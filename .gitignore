@@ -1,0 +1,12 @@
+# frontend
+frontend/node_modules
+frontend/dist
+frontend/.env.local
+frontend/.env.*.local
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# misc
+.DS_Store
+Thumbs.db
